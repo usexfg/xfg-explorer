@@ -312,11 +312,11 @@
             labels: timeLabels,
             datasets: [{
               data: smooth(data.market_data.sparkline_7d.price, 3),
-              backgroundColor: '#42380040',
+              backgroundColor: 'rgba(201,164,76,0.15)',
               fill: true,
               borderWidth: 0,
               pointRadius: 1,
-              borderColor: 'rgb(70, 41, 255)'
+              borderColor: '#c9a44c'
             }]
           },
           options: {
@@ -461,10 +461,10 @@
         labels: labelData,
         datasets: [{
           data: smooth(diffData, 2),
-          backgroundColor: 'rgb(70, 41, 255)',
+          backgroundColor: '#c9a44c',
           fill: true,
           borderWidth: 0,
-          borderColor: 'rgb(70, 41, 255)'
+          borderColor: '#c9a44c'
         }]
       },
       options: {

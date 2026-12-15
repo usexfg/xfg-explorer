@@ -92,12 +92,12 @@ var displayChart = function displayChart() {
         display: true,
         text: langData['poolsChartTitle'] || 'Network Hashrate Visualization',
         fontSize: 18,
-        fontColor: '#FFC800'
+        fontColor: '#c9a44c'
       },
       legend: {
         position: 'bottom',
         labels: {
-          fontColor: '#c8c8c8'
+          fontColor: '#c4c6d0'
         },
       },
       layout: {
