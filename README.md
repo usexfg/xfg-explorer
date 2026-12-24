@@ -13,6 +13,12 @@ revision that includes them (the `charming/xfg-explorer-network-stats`
 branch at time of writing). Everything else needed to run the explorer
 is in this branch.
 
+Note for anyone coming from fuego-suite: the suite used to carry a
+`charming/` folder (app sources, then a pointer README). That folder
+has been removed entirely — there is intentionally no frontend copy
+left in fuego-suite. This repo's `stats` branch is the single source
+for the explorer frontends; the suite keeps only the daemon RPC.
+
 ## Architecture
 
 ```
